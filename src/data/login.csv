@@ -1,0 +1,5 @@
+testCase,username,password,expectedResult
+valid login,standard_user,secret_sauce,success
+locked out user,locked_out_user,secret_sauce,error
+invalid password,standard_user,wrong_password,error
+empty password,standard_user,,error

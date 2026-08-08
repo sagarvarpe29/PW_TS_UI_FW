@@ -1,0 +1,12 @@
+node_modules/
+dist/
+test-results/
+playwright-report/
+allure-results/
+allure-report/
+.env.dev
+.env.qa
+.env.prod
+!config/env/.env.*.example
+storageState/
+*.log

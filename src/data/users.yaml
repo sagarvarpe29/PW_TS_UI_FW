@@ -1,0 +1,21 @@
+- name: Alice Johnson
+  email: alice.johnson@example.com
+  password: AlicePass123!
+  address:
+    street: 12 River Lane
+    city: Springfield
+    zip: "62701"
+  preferences:
+    newsletter: true
+    role: standard
+
+- name: Bob Smith
+  email: bob.smith@example.com
+  password: BobPass123!
+  address:
+    street: 88 Oak Avenue
+    city: Rivertown
+    zip: "44311"
+  preferences:
+    newsletter: false
+    role: admin
